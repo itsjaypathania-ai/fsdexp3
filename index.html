@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Post Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div>
+                <h1>Post Planner</h1>
+                <p>Schedule and manage your social media posts</p>
+            </div>
+
+            <button id="addPostBtn" class="primary-btn">
+                + Add Post
+            </button>
+        </header>
+
+        <section class="calendar-section">
+
+            <div class="calendar-header">
+
+                <button id="prevMonth" class="nav-btn">
+                    ❮
+                </button>
+
+                <h2 id="monthYear"></h2>
+
+                <button id="nextMonth" class="nav-btn">
+                    ❯
+                </button>
+
+            </div>
+
+            <div class="weekdays">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </div>
+
+            <div id="calendar" class="calendar"></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- Modal -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2 id="modalTitle">Add Post</h2>
+
+                <button id="closeModal" class="close-btn">
+                    ×
+                </button>
+            </div>
+
+            <form id="postForm">
+
+                <input type="hidden" id="postId">
+
+                <label>
+                    Post Title
+                    <input
+                        type="text"
+                        id="postTitle"
+                        placeholder="Enter post title"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Date
+                    <input
+                        type="date"
+                        id="postDate"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Time
+                    <input
+                        type="time"
+                        id="postTime"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Platform
+
+                    <select id="platform">
+
+                        <option value="Instagram">
+                            Instagram
+                        </option>
+
+                        <option value="Facebook">
+                            Facebook
+                        </option>
+
+                        <option value="Twitter">
+                            Twitter / X
+                        </option>
+
+                        <option value="LinkedIn">
+                            LinkedIn
+                        </option>
+
+                    </select>
+                </label>
+
+                <label>
+                    Description
+
+                    <textarea
+                        id="postDescription"
+                        rows="4"
+                        placeholder="Write your post description..."
+                    ></textarea>
+
+                </label>
+
+                <div class="form-buttons">
+
+                    <button
+                        type="button"
+                        id="deleteBtn"
+                        class="delete-btn"
+                    >
+                        Delete
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="primary-btn"
+                    >
+                        Save Post
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

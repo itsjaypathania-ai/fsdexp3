@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.app {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+.header p {
+    color: #6b7280;
+}
+
+/* Buttons */
+
+.primary-btn {
+    background: #6366f1;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.primary-btn:hover {
+    background: #4f46e5;
+}
+
+.nav-btn {
+    border: none;
+    background: #eef2ff;
+    color: #4f46e5;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-btn:hover {
+    background: #e0e7ff;
+}
+
+/* Calendar */
+
+.calendar-section {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.calendar-header h2 {
+    min-width: 200px;
+    text-align: center;
+}
+
+/* Weekdays */
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.weekdays div {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #6b7280;
+}
+
+/* Calendar grid */
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.day {
+    min-height: 130px;
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.day:hover {
+    background: #f9fafb;
+}
+
+.other-month {
+    background: #f8fafc;
+    color: #9ca3af;
+}
+
+.today {
+    background: #eef2ff;
+}
+
+.day-number {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+/* Posts */
+
+.post {
+    padding: 7px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    background: #6366f1;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.post:hover {
+    opacity: 0.9;
+}
+
+.post-title {
+    font-weight: bold;
+}
+
+.post-time {
+    opacity: 0.85;
+    margin-top: 3px;
+}
+
+.instagram {
+    background: #e1306c;
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.twitter {
+    background: #111827;
+}
+
+.linkedin {
+    background: #0a66c2;
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.close-btn {
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #6b7280;
+}
+
+/* Form */
+
+form label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    margin-top: 7px;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .app {
+        margin: 20px auto;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .day {
+        min-height: 90px;
+    }
+
+    .weekdays div {
+        font-size: 12px;
+        padding: 10px 3px;
+    }
+
+    .post {
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    .post-time {
+        display: none;
+    }
+}
